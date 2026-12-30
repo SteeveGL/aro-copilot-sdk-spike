@@ -1,0 +1,630 @@
+{
+  "generatedAt": "2026-12-30T18:20:32.074Z",
+  "sdk": {
+    "package": "@microsoft/copilot-sdk@2.0.16",
+    "runtimeVersion": "1.0.129",
+    "protocolVersion": 4,
+    "authentication": "supported-host-authenticated-account",
+    "model": "claude-sonnet-5.5"
+  },
+  "gate": "pass",
+  "scenarios": {
+    "rejection": {
+      "passed": true,
+      "status": "rejected",
+      "attempts": 0
+    },
+    "wrong-approver": {
+      "passed": true,
+      "status": "rejected",
+      "attempts": 0
+    },
+    "expiry": {
+      "passed": true,
+      "status": "expired",
+      "attempts": 0
+    },
+    "happy": {
+      "sessionId": "aro-happy-5a514afe-6c83-4bcc-bbfc-c3799f3f0e02",
+      "status": "applied",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/happy-sdk-events.jsonl"
+    },
+    "duplicateIdempotency": {
+      "coordinator": "durable-completion-return",
+      "sdkSessionsCreated": 0,
+      "attempts": 1
+    },
+    "compensation": {
+      "sessionId": "aro-compensation-afcdc914-f3ad-4e0c-977b-d7a8a9679fcd",
+      "status": "compensated",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/compensation-sdk-events.jsonl"
+    },
+    "modifiedPostimageCompensation": {
+      "sessionId": "aro-modified-postimage-compensation-14699c1e-6735-4fdc-8856-4bbfa03d09e2",
+      "status": "stale",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/modified-postimage-compensation-sdk-events.jsonl"
+    },
+    "postStartCancellation": {
+      "sessionId": "aro-post-start-cancellation-e615e09e-699b-460a-a0da-f9f77bdd6e47",
+      "status": "cancelled",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "abort",
+        "external_tool.completed",
+        "agent.interrupted",
+        "assistant.turn_end",
+        "session.background_tasks_changed",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/post-start-cancellation-sdk-events.jsonl"
+    },
+    "timeoutUnknown": {
+      "sessionId": "aro-timeout-unknown-e7bb234f-70c0-4156-a4a1-059633581184",
+      "status": "outcome unknown",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "abort",
+        "external_tool.completed",
+        "agent.interrupted",
+        "assistant.turn_end",
+        "session.background_tasks_changed",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.custom_agents_updated",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/timeout-unknown-sdk-events.jsonl"
+    },
+    "timeoutResume": {
+      "sessionId": "aro-timeout-resume-c196516e-2e2f-458b-bd4a-d5db1612ee7e",
+      "status": "applied",
+      "attempts": 2,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/timeout-resume-sdk-events.jsonl"
+    },
+    "toolSideFailure": {
+      "sessionId": "aro-tool-side-failure-a61b5819-f9c3-468c-acbb-07872cdb07b0",
+      "status": "failed",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/tool-side-failure-sdk-events.jsonl"
+    },
+    "ambiguousAfterHash": {
+      "sessionId": "aro-ambiguous-after-hash-d002287f-faf6-4bf0-af5e-da61e4af63b7",
+      "status": "outcome unknown",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "tool.execution_progress",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.reasoning_delta",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "assistant.reasoning",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/ambiguous-after-hash-sdk-events.jsonl"
+    },
+    "abruptProcess": {
+      "exitCode": 86,
+      "classificationBeforeReconciliation": "applying",
+      "reconciliation": "applied",
+      "attempts": 1
+    },
+    "stalePrecondition": {
+      "sessionId": "aro-stale-precondition-064cf99b-e9d5-45e0-beca-f8f7e25aa3c8",
+      "status": "stale",
+      "attempts": 1,
+      "eventTypes": [
+        "session.start",
+        "session.managed_settings_resolved",
+        "session.indexed_search",
+        "pending_messages.modified",
+        "hook.start",
+        "session.title_changed",
+        "hook.end",
+        "session.skills_loaded",
+        "session.mcp_server_status_changed",
+        "session.mcp_servers_loaded",
+        "session.mcp_server_tools_loaded",
+        "session.info",
+        "session.tools_updated",
+        "instruction.update",
+        "user.message",
+        "system.message",
+        "assistant.turn_start",
+        "session.usage_info",
+        "model.call_start",
+        "model.model_call_started",
+        "assistant.streaming_delta",
+        "assistant.tool_call_delta",
+        "assistant.usage",
+        "model.call_finished",
+        "assistant.message",
+        "tool.execution_start",
+        "model.call_final_result",
+        "external_tool.requested",
+        "external_tool.completed",
+        "tool.execution_complete",
+        "assistant.turn_end",
+        "assistant.message_start",
+        "assistant.message_delta",
+        "session.usage_checkpoint",
+        "assistant.idle",
+        "session.idle",
+        "session.shutdown"
+      ],
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/stale-precondition-sdk-events.jsonl"
+    },
+    "coldResume": {
+      "sessionId": "aro-cold-1b10d9f3-848f-49a3-a15f-afefced79076",
+      "reply": "COLD-RESUMED",
+      "events": [
+        {
+          "type": "session.resume",
+          "id": "079b6a75-41cc-4d5c-b8d8-615b4ddffdf1"
+        },
+        {
+          "type": "session.title_changed",
+          "id": "fa971c5c-5906-4d2b-ad51-4860064bf15a"
+        },
+        {
+          "type": "session.tools_updated",
+          "id": "15f91e0f-1f87-4018-ac29-9c24933600eb"
+        },
+        {
+          "type": "session.tools_updated",
+          "id": "324c872f-67f7-4cee-bbea-464b01bd17c9"
+        },
+        {
+          "type": "session.managed_settings_resolved",
+          "id": "fcb34157-9e5e-4b45-9fb4-c4eb9eae4546"
+        },
+        {
+          "type": "session.indexed_search",
+          "id": "7e7801e3-5693-4bc2-b3c3-f04ac02b742c"
+        },
+        {
+          "type": "session.indexed_search",
+          "id": "fa5a62bb-eef7-41bc-ab22-b3a6e33f420e"
+        },
+        {
+          "type": "pending_messages.modified",
+          "id": "635ea3d2-b41f-46ee-ac22-8518d697e905"
+        },
+        {
+          "type": "pending_messages.modified",
+          "id": "44eab886-bafb-4027-b77a-b4b83916f1cb"
+        },
+        {
+          "type": "session.skills_loaded",
+          "id": "56bba1f1-5cd3-4c1a-80ae-a1dbab22c3c0"
+        },
+        {
+          "type": "session.mcp_server_status_changed",
+          "id": "0d36866d-be8f-490a-8e13-ab2e901467be"
+        },
+        {
+          "type": "session.mcp_server_status_changed",
+          "id": "088fe2e0-37e2-4343-aeaa-90e0a211636a"
+        },
+        {
+          "type": "session.mcp_servers_loaded",
+          "id": "84b75f99-aef0-4816-8082-77c2b6381bf5"
+        },
+        {
+          "type": "session.mcp_server_tools_loaded",
+          "id": "a73b1035-be91-4027-adc6-a1f1c871fdb6"
+        },
+        {
+          "type": "session.info",
+          "id": "fdfdc71d-3646-4b24-bf02-14ecce3e2004"
+        },
+        {
+          "type": "session.tools_updated",
+          "id": "8fb98c64-1ed9-4419-9437-55b8caf3bafb"
+        },
+        {
+          "type": "user.message",
+          "id": "4b36b08f-53dc-4d33-9179-fa0a4981805a"
+        },
+        {
+          "type": "system.message",
+          "id": "9f211346-46d9-4da2-9a83-7bb0ab971cbf"
+        },
+        {
+          "type": "assistant.turn_start",
+          "id": "e105bc85-b644-430d-bf48-6bd4d47b0118"
+        },
+        {
+          "type": "session.usage_info",
+          "id": "25fdd7a9-3a69-4c19-bad0-631aaa605532"
+        },
+        {
+          "type": "model.call_start",
+          "id": "0a4025cc-57d4-4ebc-bed1-9ec2d1e62b46"
+        },
+        {
+          "type": "model.model_call_started",
+          "id": "60ef5631-ac91-4fc3-98e7-80d0c09076b0"
+        },
+        {
+          "type": "assistant.streaming_delta",
+          "id": "6749ec57-674d-49d3-bb52-2621c3fd4d9a"
+        },
+        {
+          "type": "assistant.message_start",
+          "id": "357df5b6-3858-41eb-ad39-919b9f10a63c"
+        },
+        {
+          "type": "assistant.message_delta",
+          "id": "66f88404-7978-423d-852e-51ac9ac2f0db"
+        },
+        {
+          "type": "assistant.message_delta",
+          "id": "0bd064c6-32c0-4ab7-a6fe-d9b325bc95ac"
+        },
+        {
+          "type": "assistant.streaming_delta",
+          "id": "b7fe9735-02f8-47a5-8afa-871339791742"
+        },
+        {
+          "type": "assistant.usage",
+          "id": "b48ceed8-d633-4704-b2dc-0fb4236e6f6b"
+        },
+        {
+          "type": "model.call_finished",
+          "id": "33b1c0cf-ecc7-4f36-a812-962061129f56"
+        },
+        {
+          "type": "assistant.message",
+          "id": "d9e2e083-e4f0-420a-b359-13059d6b5aef"
+        },
+        {
+          "type": "model.call_final_result",
+          "id": "eff1bb34-8119-465f-aad4-1165902d30ae"
+        },
+        {
+          "type": "assistant.turn_end",
+          "id": "d3954509-cd38-4178-9503-16cb1b682545"
+        },
+        {
+          "type": "session.usage_checkpoint",
+          "id": "2a42ac73-9884-46ca-9226-d9bb95fa49e3"
+        },
+        {
+          "type": "assistant.idle",
+          "id": "74ff8946-3a96-4700-a76a-79e215e95606"
+        },
+        {
+          "type": "session.idle",
+          "id": "08d6e05b-c1c1-4d67-97ce-3acccb0b58f4"
+        },
+        {
+          "type": "session.shutdown",
+          "id": "b6b59e6d-e1d0-4288-9f45-04d135f665a5"
+        }
+      ]
+    }
+  },
+  "evidenceRoot": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32",
+  "passedScenarioNames": [
+    "rejection",
+    "wrong-approver",
+    "expiry",
+    "happy",
+    "duplicateIdempotency",
+    "compensation",
+    "modifiedPostimageCompensation",
+    "postStartCancellation",
+    "timeoutUnknown",
+    "timeoutResume",
+    "toolSideFailure",
+    "ambiguousAfterHash",
+    "abruptProcess",
+    "stalePrecondition",
+    "coldResume"
+  ],
+  "limitations": [
+    "sendAndWait timeout stops waiting only; it does not abort agent work",
+    "post-start cancellation is cooperative and does not imply rollback",
+    "the SDK does not provide cross-process atomic CAS for the local file; the app tool enforces the documented hash check and atomic replacement"
+  ],
+  "references": [
+    "https://docs.github.com/copilot/how-tos/copilot-sdk",
+    "https://github.com/github/copilot-sdk"
+  ]
+}

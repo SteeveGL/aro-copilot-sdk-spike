@@ -1,0 +1,6 @@
+coverage/
+dist/
+node_modules/
+spike-state/
+.test-state/
+evidence/raw/

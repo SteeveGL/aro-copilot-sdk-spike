@@ -1,0 +1,26 @@
+{
+  "name": "aro-copilot-sdk-spike",
+  "version": "1.0.0",
+  "description": "Gate 0 evidence spike for Aro's Copilot SDK integration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test src/**/*.test.ts",
+    "spike:smoke": "node src/smoke.ts",
+    "spike:run": "node src/run-spike.ts",
+    "spike:resume": "node src/resume-spike.ts",
+    "spike:scenarios": "node src/run-scenarios.ts"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "@microsoft/copilot-sdk": "2.0.16"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}
