@@ -10,7 +10,8 @@
     "spike:smoke": "node src/smoke.ts",
     "spike:run": "node src/run-spike.ts",
     "spike:resume": "node src/resume-spike.ts",
-    "spike:scenarios": "node src/run-scenarios.ts"
+    "spike:scenarios": "node src/run-scenarios.ts",
+    "gate1:validate": "npm --prefix gate1-extension run package"
   },
   "license": "UNLICENSED",
   "engines": {

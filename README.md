@@ -60,3 +60,17 @@ compensation.
 The SDK wait timeout is not an abort: the runner requests cancellation after
 the wait expires and records the result as unknown until hash reconciliation.
 Post-start cancellation is cooperative and never reported as undo.
+
+## Gate 1 extension
+
+The Gate 1 VS Code extension is implemented in
+[`gate1-extension/`](gate1-extension/README.md). It reuses the passed Gate 0
+evidence while stopping before approval or Copilot execution.
+
+From this repository root:
+
+```bash
+npm ci
+npm --prefix gate1-extension ci
+npm run gate1:validate
+```

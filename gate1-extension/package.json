@@ -1,0 +1,108 @@
+{
+  "name": "aro-vscode-gate1",
+  "displayName": "Aro",
+  "version": "0.1.0",
+  "description": "GUI-first VS Code proof of concept for governed agent routing, approval, state, and audit.",
+  "publisher": "Aro-AgentRosterOrchestrator",
+  "main": "./dist/extension.cjs",
+  "type": "module",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "check:gate0": "node scripts/check-gate0.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test scripts esbuild.mjs",
+    "test": "node --test src/**/*.test.ts",
+    "test:ui": "export TEST_RESOURCES=\"/proc/self/cwd/.t\"; npm run build && xvfb-run -a extest setup-and-run",
+    "package": "npm run check:gate0 && npm run typecheck && npm run lint && npm run test && npm run build && vsce package --no-dependencies"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:aro.roster",
+    "onView:aro.request",
+    "onView:aro.state",
+    "onView:aro.audit",
+    "onCommand:aro.refresh",
+    "onCommand:aro.open"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "aro.open",
+        "title": "Open Aro",
+        "icon": "$(organization)"
+      },
+      {
+        "command": "aro.refresh",
+        "title": "Refresh",
+        "icon": "$(refresh)"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "aro",
+          "title": "Aro",
+          "icon": "media/aro.svg"
+        }
+      ]
+    },
+    "views": {
+      "aro": [
+        {
+          "id": "aro.roster",
+          "name": "Roster",
+          "type": "webview"
+        },
+        {
+          "id": "aro.request",
+          "name": "Request",
+          "type": "webview"
+        },
+        {
+          "id": "aro.state",
+          "name": "State",
+          "type": "webview"
+        },
+        {
+          "id": "aro.audit",
+          "name": "Audit",
+          "type": "webview"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "aro.refresh",
+          "when": "view == aro.roster || view == aro.request || view == aro.state || view == aro.audit",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike.git"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike#readme",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/mocha": "10.0.10",
+    "@types/node": "26.6.12",
+    "@types/vscode": "1.105.0",
+    "@vscode/vsce": "4.1.1",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "mocha": "12.0.3",
+    "tsx": "4.23.0",
+    "typescript": "6.0.2",
+    "typescript-eslint": "8.79.0",
+    "vscode-extension-tester": "8.33.0"
+  }
+}

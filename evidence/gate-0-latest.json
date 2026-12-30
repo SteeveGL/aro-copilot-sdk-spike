@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:20:32.074Z",
+  "generatedAt": "2026-12-30T18:35:40.525Z",
   "sdk": {
     "package": "@microsoft/copilot-sdk@2.0.16",
     "runtimeVersion": "1.0.129",
@@ -25,7 +25,7 @@
       "attempts": 0
     },
     "happy": {
-      "sessionId": "aro-happy-5a514afe-6c83-4bcc-bbfc-c3799f3f0e02",
+      "sessionId": "aro-happy-6eb89451-6f7c-4998-a9df-29f8004c0f32",
       "status": "applied",
       "attempts": 1,
       "eventTypes": [
@@ -67,7 +67,7 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/happy-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/happy-sdk-events.jsonl"
     },
     "duplicateIdempotency": {
       "coordinator": "durable-completion-return",
@@ -75,7 +75,7 @@
       "attempts": 1
     },
     "compensation": {
-      "sessionId": "aro-compensation-afcdc914-f3ad-4e0c-977b-d7a8a9679fcd",
+      "sessionId": "aro-compensation-3a8de82b-391b-4bb8-86e2-40ca9f0f1bee",
       "status": "compensated",
       "attempts": 1,
       "eventTypes": [
@@ -118,10 +118,10 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/compensation-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/compensation-sdk-events.jsonl"
     },
     "modifiedPostimageCompensation": {
-      "sessionId": "aro-modified-postimage-compensation-14699c1e-6735-4fdc-8856-4bbfa03d09e2",
+      "sessionId": "aro-modified-postimage-compensation-b5060130-1abd-43da-977d-8f3431b627b8",
       "status": "stale",
       "attempts": 1,
       "eventTypes": [
@@ -163,10 +163,10 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/modified-postimage-compensation-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/modified-postimage-compensation-sdk-events.jsonl"
     },
     "postStartCancellation": {
-      "sessionId": "aro-post-start-cancellation-e615e09e-699b-460a-a0da-f9f77bdd6e47",
+      "sessionId": "aro-post-start-cancellation-4f92808c-3735-4ed6-a52e-123e511eabdf",
       "status": "cancelled",
       "attempts": 1,
       "eventTypes": [
@@ -209,10 +209,10 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/post-start-cancellation-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/post-start-cancellation-sdk-events.jsonl"
     },
     "timeoutUnknown": {
-      "sessionId": "aro-timeout-unknown-e7bb234f-70c0-4156-a4a1-059633581184",
+      "sessionId": "aro-timeout-unknown-fe1be9a2-72d6-4a65-bdfd-d7595e9cfbd7",
       "status": "outcome unknown",
       "attempts": 1,
       "eventTypes": [
@@ -256,10 +256,10 @@
         "session.custom_agents_updated",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/timeout-unknown-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/timeout-unknown-sdk-events.jsonl"
     },
     "timeoutResume": {
-      "sessionId": "aro-timeout-resume-c196516e-2e2f-458b-bd4a-d5db1612ee7e",
+      "sessionId": "aro-timeout-resume-5a4f2b8d-ec72-4667-a83a-5e19dd35cee2",
       "status": "applied",
       "attempts": 2,
       "eventTypes": [
@@ -302,10 +302,10 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/timeout-resume-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/timeout-resume-sdk-events.jsonl"
     },
     "toolSideFailure": {
-      "sessionId": "aro-tool-side-failure-a61b5819-f9c3-468c-acbb-07872cdb07b0",
+      "sessionId": "aro-tool-side-failure-e1e46cc7-5b69-4ebb-8d74-3dc0e3b08c6c",
       "status": "failed",
       "attempts": 1,
       "eventTypes": [
@@ -348,10 +348,10 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/tool-side-failure-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/tool-side-failure-sdk-events.jsonl"
     },
     "ambiguousAfterHash": {
-      "sessionId": "aro-ambiguous-after-hash-d002287f-faf6-4bf0-af5e-da61e4af63b7",
+      "sessionId": "aro-ambiguous-after-hash-5604600f-10e2-41d6-8042-2e6a96a4f643",
       "status": "outcome unknown",
       "attempts": 1,
       "eventTypes": [
@@ -387,16 +387,14 @@
         "external_tool.completed",
         "tool.execution_complete",
         "assistant.turn_end",
-        "assistant.reasoning_delta",
         "assistant.message_start",
         "assistant.message_delta",
-        "assistant.reasoning",
         "session.usage_checkpoint",
         "assistant.idle",
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/ambiguous-after-hash-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/ambiguous-after-hash-sdk-events.jsonl"
     },
     "abruptProcess": {
       "exitCode": 86,
@@ -405,7 +403,7 @@
       "attempts": 1
     },
     "stalePrecondition": {
-      "sessionId": "aro-stale-precondition-064cf99b-e9d5-45e0-beca-f8f7e25aa3c8",
+      "sessionId": "aro-stale-precondition-f0518605-e85d-488a-a802-2fd8d3166bc0",
       "status": "stale",
       "attempts": 1,
       "eventTypes": [
@@ -447,160 +445,160 @@
         "session.idle",
         "session.shutdown"
       ],
-      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32/stale-precondition-sdk-events.jsonl"
+      "eventsPath": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa/stale-precondition-sdk-events.jsonl"
     },
     "coldResume": {
-      "sessionId": "aro-cold-1b10d9f3-848f-49a3-a15f-afefced79076",
+      "sessionId": "aro-cold-f364ee13-fad7-4262-8d33-99b4256a762c",
       "reply": "COLD-RESUMED",
       "events": [
         {
           "type": "session.resume",
-          "id": "079b6a75-41cc-4d5c-b8d8-615b4ddffdf1"
+          "id": "9def19f9-4fe0-4b50-b531-3864d838d967"
         },
         {
           "type": "session.title_changed",
-          "id": "fa971c5c-5906-4d2b-ad51-4860064bf15a"
+          "id": "6aa3d32f-79c9-417c-871b-917a9a07e0a2"
         },
         {
           "type": "session.tools_updated",
-          "id": "15f91e0f-1f87-4018-ac29-9c24933600eb"
+          "id": "bd3c0730-2aee-43a0-827e-3f6e373c6068"
         },
         {
           "type": "session.tools_updated",
-          "id": "324c872f-67f7-4cee-bbea-464b01bd17c9"
+          "id": "f76cd7bc-ff7d-4b64-96c9-738d0e06a8df"
         },
         {
           "type": "session.managed_settings_resolved",
-          "id": "fcb34157-9e5e-4b45-9fb4-c4eb9eae4546"
+          "id": "74180b61-dc8c-414b-a072-f1d9eee33650"
         },
         {
           "type": "session.indexed_search",
-          "id": "7e7801e3-5693-4bc2-b3c3-f04ac02b742c"
+          "id": "4e48f8bc-1110-4576-8ad4-7e107d67a317"
         },
         {
           "type": "session.indexed_search",
-          "id": "fa5a62bb-eef7-41bc-ab22-b3a6e33f420e"
+          "id": "c8b4c59d-64cc-4d0c-8665-8cd8e118c0db"
         },
         {
           "type": "pending_messages.modified",
-          "id": "635ea3d2-b41f-46ee-ac22-8518d697e905"
+          "id": "cc8d4576-b9d3-46cf-9c65-5b3849dd27f4"
         },
         {
           "type": "pending_messages.modified",
-          "id": "44eab886-bafb-4027-b77a-b4b83916f1cb"
+          "id": "a9c2fa7f-bb7d-4c2c-b820-7e2fb2edffc5"
         },
         {
           "type": "session.skills_loaded",
-          "id": "56bba1f1-5cd3-4c1a-80ae-a1dbab22c3c0"
+          "id": "8323fb64-1a3d-4ffa-b7bf-09649cc16906"
         },
         {
           "type": "session.mcp_server_status_changed",
-          "id": "0d36866d-be8f-490a-8e13-ab2e901467be"
+          "id": "c480e6c6-b3a3-4c39-aea7-2b63dffa0881"
         },
         {
           "type": "session.mcp_server_status_changed",
-          "id": "088fe2e0-37e2-4343-aeaa-90e0a211636a"
+          "id": "b9a7b2c6-08c3-4c82-ad4a-39b3d15d9071"
         },
         {
           "type": "session.mcp_servers_loaded",
-          "id": "84b75f99-aef0-4816-8082-77c2b6381bf5"
+          "id": "af73fc11-0ab8-4d90-9e6f-f924426c540b"
         },
         {
           "type": "session.mcp_server_tools_loaded",
-          "id": "a73b1035-be91-4027-adc6-a1f1c871fdb6"
+          "id": "f48c1b6b-b092-44e5-be8e-ef81df31070d"
         },
         {
           "type": "session.info",
-          "id": "fdfdc71d-3646-4b24-bf02-14ecce3e2004"
+          "id": "739b11f9-513a-4381-a1ab-b48dbd43ec42"
         },
         {
           "type": "session.tools_updated",
-          "id": "8fb98c64-1ed9-4419-9437-55b8caf3bafb"
+          "id": "e73625e3-8afc-4947-a47f-ddc6e17a8a35"
         },
         {
           "type": "user.message",
-          "id": "4b36b08f-53dc-4d33-9179-fa0a4981805a"
+          "id": "c4a231a0-6a21-46de-bca2-671cab0910d8"
         },
         {
           "type": "system.message",
-          "id": "9f211346-46d9-4da2-9a83-7bb0ab971cbf"
+          "id": "75528192-af87-4c0d-bfc6-7315a8137107"
         },
         {
           "type": "assistant.turn_start",
-          "id": "e105bc85-b644-430d-bf48-6bd4d47b0118"
+          "id": "0cfe155d-5d87-4a69-a02a-33f8a80c8742"
         },
         {
           "type": "session.usage_info",
-          "id": "25fdd7a9-3a69-4c19-bad0-631aaa605532"
+          "id": "bae170ed-967c-4074-add8-b55bec7dd002"
         },
         {
           "type": "model.call_start",
-          "id": "0a4025cc-57d4-4ebc-bed1-9ec2d1e62b46"
+          "id": "cc4931f0-4cd3-4bec-bd5a-1a3984ab2082"
         },
         {
           "type": "model.model_call_started",
-          "id": "60ef5631-ac91-4fc3-98e7-80d0c09076b0"
+          "id": "1e95f4a1-709d-4501-aef9-f5b1d8f57a1d"
         },
         {
           "type": "assistant.streaming_delta",
-          "id": "6749ec57-674d-49d3-bb52-2621c3fd4d9a"
+          "id": "82b42d42-da36-4077-afb8-0fdc7a91c581"
         },
         {
           "type": "assistant.message_start",
-          "id": "357df5b6-3858-41eb-ad39-919b9f10a63c"
+          "id": "f31b2596-5bc2-4f52-b9be-46f70c323318"
         },
         {
           "type": "assistant.message_delta",
-          "id": "66f88404-7978-423d-852e-51ac9ac2f0db"
+          "id": "839349be-2f7b-4245-8d1e-8d1cceb2ec38"
         },
         {
           "type": "assistant.message_delta",
-          "id": "0bd064c6-32c0-4ab7-a6fe-d9b325bc95ac"
+          "id": "39833f02-2214-4782-a71b-33b73fedfd9d"
         },
         {
           "type": "assistant.streaming_delta",
-          "id": "b7fe9735-02f8-47a5-8afa-871339791742"
+          "id": "d02fbf90-d80d-4c42-ab0d-45cbf0dd9c1e"
         },
         {
           "type": "assistant.usage",
-          "id": "b48ceed8-d633-4704-b2dc-0fb4236e6f6b"
+          "id": "707ddea5-680e-4984-b2bd-91d2d26f1ef9"
         },
         {
           "type": "model.call_finished",
-          "id": "33b1c0cf-ecc7-4f36-a812-962061129f56"
+          "id": "2ae5458f-9569-490b-a375-60bf1c826a31"
         },
         {
           "type": "assistant.message",
-          "id": "d9e2e083-e4f0-420a-b359-13059d6b5aef"
+          "id": "0bd71f75-a1de-4726-b4b9-6fda168a4a27"
         },
         {
           "type": "model.call_final_result",
-          "id": "eff1bb34-8119-465f-aad4-1165902d30ae"
+          "id": "9a6d71b6-b3d9-4ad9-a9cc-5a073aebc089"
         },
         {
           "type": "assistant.turn_end",
-          "id": "d3954509-cd38-4178-9503-16cb1b682545"
+          "id": "c7cad694-d2d1-456c-944a-7ed3a77ddfe6"
         },
         {
           "type": "session.usage_checkpoint",
-          "id": "2a42ac73-9884-46ca-9226-d9bb95fa49e3"
+          "id": "3fcb7f22-25d7-41c2-b4bc-717c53a6aa2a"
         },
         {
           "type": "assistant.idle",
-          "id": "74ff8946-3a96-4700-a76a-79e215e95606"
+          "id": "88b9adb2-127f-4178-b836-b922885ceba4"
         },
         {
           "type": "session.idle",
-          "id": "08d6e05b-c1c1-4d67-97ce-3acccb0b58f4"
+          "id": "3d667b13-fc6b-4723-b4c0-1a2ba8e80163"
         },
         {
           "type": "session.shutdown",
-          "id": "b6b59e6d-e1d0-4288-9f45-04d135f665a5"
+          "id": "010ea6f0-0770-415a-bd4a-1ee4d51f6b3b"
         }
       ]
     }
   },
-  "evidenceRoot": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-d967ba22-22c2-4a85-84f4-ba8bfb165a32",
+  "evidenceRoot": "/home/user/sources/github.com/Aro-AgentRosterOrchestrator/aro-copilot-sdk-spike/spike-state/scenarios-6dd1f749-2341-4a67-bf80-1c263b5802fa",
   "passedScenarioNames": [
     "rejection",
     "wrong-approver",

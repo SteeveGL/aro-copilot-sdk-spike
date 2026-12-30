@@ -1,0 +1,15 @@
+.github/**
+.gitignore
+.test-state/**
+.t/**
+docs/**
+src/**
+test/**
+extester.config.json
+.mocharc.cjs
+scripts/**
+esbuild.mjs
+eslint.config.mjs
+tsconfig*.json
+package-lock.json
+**/*.map

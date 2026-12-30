@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Gate 1 Extension (No Folder)",
+      "type": "extensionHost",
+      "request": "launch",
+      "runtimeExecutable": "${execPath}",
+      "args": [
+        "--disable-extensions",
+        "--extensionDevelopmentPath=${workspaceFolder}/gate1-extension"
+      ],
+      "outFiles": [
+        "${workspaceFolder}/gate1-extension/dist/**/*.js",
+        "${workspaceFolder}/gate1-extension/dist/**/*.cjs"
+      ],
+      "preLaunchTask": "Gate 1: build"
+    }
+  ]
+}
